@@ -1,8 +1,7 @@
-class Hello{
-public static String greet(String name){
-return "welcome to Devops lab"+" "+name;
-}
+public class Hello{
 public static void main(String[] args){
-System.out.println(greet(args[0]));
+string name = System.getenv(:USERNAME_VAR");
+if (name !=null){
+System.out.println("Hello, " + name);
 }
 }
